@@ -1009,3 +1009,8 @@
         }
     }
 }
+
+/* Contact page: the intro band already says "Get in touch", so hide the form's own heading */
+#app .front-page-wrapper.contact .custom-form-widget .widget-header {
+    display: none;
+}
