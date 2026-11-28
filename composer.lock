@@ -7650,12 +7650,12 @@
             "source": {
                 "type": "git",
                 "url": "git@github.com:TomYates1996/cms-core.git",
-                "reference": "56543d979f825ea39bc1db280c110b534385e996"
+                "reference": "23fec56212caeaddd58c097fdf4d8f7f27842a58"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/TomYates1996/cms-core/zipball/56543d979f825ea39bc1db280c110b534385e996",
-                "reference": "56543d979f825ea39bc1db280c110b534385e996",
+                "url": "https://api.github.com/repos/TomYates1996/cms-core/zipball/23fec56212caeaddd58c097fdf4d8f7f27842a58",
+                "reference": "23fec56212caeaddd58c097fdf4d8f7f27842a58",
                 "shasum": ""
             },
             "require": {
@@ -7693,7 +7693,7 @@
                 "source": "https://github.com/TomYates1996/cms-core/tree/main",
                 "issues": "https://github.com/TomYates1996/cms-core/issues"
             },
-            "time": "2026-11-28T15:14:20+00:00"
+            "time": "2026-11-28T16:33:35+00:00"
         },
         {
             "name": "vlucas/phpdotenv",
