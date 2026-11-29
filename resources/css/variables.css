@@ -167,7 +167,7 @@
     color: var(--black);
 }
 
-#app .hero_image_alt .content .item .text-section h3.slide-title {
+#app .hero_image_alt .content .item .text-section .slide-title {
     font-size: 32px;
     @media screen and (min-width: 64em) {
         font-size: 4.375rem;
@@ -535,7 +535,7 @@
         color: var(--white);
         /* Make the image clickable or set below to all if you want to disable it */
         pointer-events: none;
-        h3.slide-title {
+        .slide-title {
             font-size: 2.5rem;
             color: var(--white);
             font-weight: 400;
@@ -955,7 +955,7 @@
 
 /* Home page */
 #app .front-page-wrapper.home {
-    .hero.hero_image .text-section h3.slide-title {
+    .hero.hero_image .text-section .slide-title {
         font-size: 2.75rem;
         font-weight: 800;
         letter-spacing: -0.01em;
