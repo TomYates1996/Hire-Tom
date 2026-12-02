@@ -708,7 +708,6 @@
 }
 
 
-/* Project detail pages (any page with a tech logo strip) */
 #app .front-page-wrapper:has(.core-widget.slider_icon) {
     --proj-soft: color-mix(in srgb, var(--primary-colour) 5%, #fff);
     --proj-line: color-mix(in srgb, var(--primary-colour) 14%, transparent);
@@ -944,7 +943,6 @@
     }
 }
 
-/* Call-to-action photo strips (spacers with text) get the site purple */
 #app .core-widget.image.image_spacer:has(.slide-title) .content {
     background-image: none !important;
     background-color: var(--primary-colour);
@@ -953,7 +951,6 @@
     }
 }
 
-/* Home page */
 #app .front-page-wrapper.home {
     .hero.hero_image .text-section .slide-title {
         font-size: 2.75rem;
@@ -1010,7 +1007,6 @@
     }
 }
 
-/* Contact page: the intro band already says "Get in touch", so hide the form's own heading */
 #app .front-page-wrapper.contact .custom-form-widget .widget-header {
     display: none;
 }
