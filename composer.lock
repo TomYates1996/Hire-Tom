@@ -7650,12 +7650,12 @@
             "source": {
                 "type": "git",
                 "url": "git@github.com:TomYates1996/cms-core.git",
-                "reference": "89cfe7a2f6119373822a115b5692b8b92ca5f488"
+                "reference": "14688a49570de6fe19a648a361161234eda1cb9d"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/TomYates1996/cms-core/zipball/89cfe7a2f6119373822a115b5692b8b92ca5f488",
-                "reference": "89cfe7a2f6119373822a115b5692b8b92ca5f488",
+                "url": "https://api.github.com/repos/TomYates1996/cms-core/zipball/14688a49570de6fe19a648a361161234eda1cb9d",
+                "reference": "14688a49570de6fe19a648a361161234eda1cb9d",
                 "shasum": ""
             },
             "require": {
