@@ -720,6 +720,11 @@
         &.showcase_alt::before {
             background-image: linear-gradient(270deg, color-mix(in srgb, var(--primary-colour) 78%, transparent) 0%, color-mix(in srgb, var(--primary-colour) 50%, transparent) 38%, transparent 70%);
         }
+        @media screen and (max-width: 39.99em) {
+            &::before, &.showcase_alt::before {
+                background-image: linear-gradient(180deg, color-mix(in srgb, var(--primary-colour) 82%, transparent) 0%, color-mix(in srgb, var(--primary-colour) 62%, transparent) 45%, transparent 85%);
+            }
+        }
         .widget-header {
             p.widget-description {
                 max-width: 44ch;
@@ -969,6 +974,11 @@
         }
         &.showcase_alt::before {
             background-image: linear-gradient(270deg, color-mix(in srgb, var(--primary-colour) 78%, transparent) 0%, color-mix(in srgb, var(--primary-colour) 50%, transparent) 38%, transparent 70%);
+        }
+        @media screen and (max-width: 39.99em) {
+            &::before, &.showcase_alt::before {
+                background-image: linear-gradient(180deg, color-mix(in srgb, var(--primary-colour) 82%, transparent) 0%, color-mix(in srgb, var(--primary-colour) 62%, transparent) 45%, transparent 85%);
+            }
         }
         .widget-header {
             p.widget-description {
