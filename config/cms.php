@@ -21,4 +21,8 @@ return [
     'coupons' => true,
     'bookings' => true,
     'generate_site' => false,
+    'fonts' => [
+        'stylesheet' => 'https://fonts.googleapis.com/css2?family=Signika:wght@300;400;500;600;700&display=swap',
+        'preload' => ['https://fonts.gstatic.com/s/signika/v29/vEFO2_JTCgwQ5ejvMV0Ox_Kg1UwJ0tKfX6bBjM4.woff2'],
+    ],
 ];
